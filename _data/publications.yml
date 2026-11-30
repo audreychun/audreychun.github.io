@@ -1,0 +1,60 @@
+# PUBLICATIONS PAGE
+# - Links are pdf, preprint, arxiv, and code. Leave one as "" to hide it.
+# - images are in images/publications/
+
+
+- title: "Training-free generation of 4D CT and other rare acquisitions improves segmentation across modalities"
+  authors: "Sadeé C., Dils A., Hundal N., Wan K., <strong>Chun A.</strong>, …, Gevaert O."
+  venue: ""
+  image: "phys_aug.jpg"
+  pdf: ""
+  preprint: "https://doi.org/10.64898/2026.10.22.26365566"
+  arxiv: ""
+  code: ""
+
+- title: "Deep learning models detect neuromuscular diseases and quantify functional impairment from video-derived biomechanics data"
+  authors: "Covitz S., Ruth P., Vogt-Domke S., Ong C., Tan T., <strong>Chun A.</strong>, …, Duong T., Delp S."
+  venue: ""
+  image: ""
+  pdf: ""
+  preprint: "https://doi.org/10.64898/2026.09.30.754736"
+  arxiv: ""
+  code: ""
+
+- title: "Semi-supervised machine learning reveals three distinct neuroanatomical subtypes in HIV-related cognitive impairment"
+  authors: "<strong>Chun A.</strong>, Cooley S., An G., Ances B., Sotiras A."
+  venue: "In preparation for The Lancet HIV"
+  image: "neurohiv.jpg"
+  pdf: ""
+  preprint: ""
+  arxiv: ""
+  code: ""
+
+- title: "Video-derived biomechanical function reflects whole-body MRI composition across neuromuscular disease phenotypes"
+  authors: "<strong>Chun A.</strong>, Yao A., Vogt-Domke S., Covitz S., Ruth P., Rogers M., Pai A., He J., Attariwala R., Wesselink E., Weber K., de Monts C., Duong T."
+  venue: "In preparation for IEEE TSNRE"
+  image: ""
+  pdf: ""
+  preprint: ""
+  arxiv: ""
+  code: ""
+
+- title: "Structural and non-structural neuromuscular diseases share global and muscle-localized limitations to exercise recovery"
+  authors: "<strong>Chun A.</strong>*, Rajamani G.*, …, Taivassalo T., Duong T."
+  venue: "Under review at Frontiers in Physiology"
+  image: "struct_nonstruct_nirs.png"
+  pdf: ""
+  preprint: ""
+  arxiv: ""
+  code: "https://github.com/StanfordNM/cpet-nirs-structural"
+
+- title: "Beyond peak oxygen uptake: muscle oxygenation during assisted arm cycling in spinal muscular atrophy and Duchenne muscular dystrophy"
+  authors: "<strong>Chun A.</strong>, Vogt-Domke S., …, de Monts C., Duong T."
+  venue: "Submitted to Journal of Translational Medicine"
+  image: "a6mct_nirs.png"
+  pdf: ""
+  preprint: ""
+  arxiv: ""
+  code: "https://github.com/StanfordNM/cpet-nirs-A6MCT"
+
+

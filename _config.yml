@@ -10,7 +10,7 @@
 locale                   : "en-US"
 title                    : "Audrey S. Chun"
 title_separator          : "-"
-name                     : &name "Your Name"
+name                     : &name "Audrey Chun"
 description              : &description "personal description"
 url                      : https://audreychun.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -20,10 +20,10 @@ repository               : "audreychun/audreychun.github.io"
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
-  avatar: "grad_headshot.JPG"
+  avatar: "grad_ledge.jpg"
   name: "Audrey S. Chun"
   pronouns:
-  bio: "Computer Science + Data Science"
+  bio: ""
   location: "Stanford, CA"
   employer: "Stanford University"
   email: "audchun@stanford.edu"

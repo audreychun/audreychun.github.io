@@ -5,37 +5,34 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
 {% include base_path %}
 
+<!-- To add or edit publications, change _data/publications.yml (not this file). -->
 
-Under construction 🚧.
+<hr>
 
-
-<!-- New style rendering if publication categories are defined -->
-
- <!--
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
+{% if site.author.googlescholar %}
+  <p>For a full list of publications, please see <a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">Google Scholar</a>.</p>
 {% endif %}
+<p class="pub__note"><em>* Co-first authors</em></p>
 
--->
+{% for pub in site.data.publications %}
+  <div class="pub">
+    <div class="pub__image">
+      {% if pub.image and pub.image != "" %}
+        <img src="{{ base_path }}/images/publications/{{ pub.image }}" alt="Thumbnail for {{ pub.title | strip_html | escape }}">
+      {% else %}
+        <div class="pub__placeholder"></div>
+      {% endif %}
+    </div>
+    <div class="pub__details">
+      <h3 class="pub__title">{{ pub.title }}</h3>
+      <p>{{ pub.authors }}</p>
+      <p class="pub__venue"><em>{{ pub.venue }}</em></p>
+      {% capture links %}{% if pub.pdf and pub.pdf != "" %}<a href="{{ pub.pdf }}" target="_blank" rel="noopener noreferrer">pdf</a>{% endif %}{% if pub.preprint and pub.preprint != "" %}<a href="{{ pub.preprint }}" target="_blank" rel="noopener noreferrer">preprint</a>{% endif %}{% if pub.arxiv and pub.arxiv != "" %}<a href="{{ pub.arxiv }}" target="_blank" rel="noopener noreferrer">arXiv</a>{% endif %}{% if pub.code and pub.code != "" %}<a href="{{ pub.code }}" target="_blank" rel="noopener noreferrer">code</a>{% endif %}{% endcapture %}
+      {% if links != "" %}
+        <p class="pub__links">{{ links | replace: "</a><a", "</a> | <a" }}</p>
+      {% endif %}
+    </div>
+  </div>
+{% endfor %}

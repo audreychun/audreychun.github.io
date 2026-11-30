@@ -5,9 +5,8 @@
 # prevent it from being included in the site.
 
 main:
-  # publications tab is temporarily hidden, uncomment these two lines to restore
-  # - title: "Publications"
-  #   url: /publications/
+  - title: "Publications"
+    url: /publications/
 
   - title: "CV↗"
     url: https://drive.google.com/file/d/1ny1tBiNrx7ir3JEGk4KxySls9pxZV9pI/view?usp=drive_link

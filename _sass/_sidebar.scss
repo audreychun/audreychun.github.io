@@ -21,7 +21,7 @@
   }
 
   @include breakpoint($large) {
-    @include span(2 of 12);
+    @include span(3 of 12);
     opacity: 1;
     -webkit-transition: opacity 0.2s ease-in-out;
             transition: opacity 0.2s ease-in-out;
@@ -90,8 +90,10 @@
   }
 
   img {
-    max-width: 175px;
-    border-radius: 50%;
+    max-width: 262px;
+    aspect-ratio: 1 / 1.28; // height is 1.28x the width
+    object-fit: cover;      // crop instead of stretching
+    border-radius: 10px;
 
     @include breakpoint($large) {
       padding: 5px;
