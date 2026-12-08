@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I'm Audrey, a research data scientist at Stanford Medicine. I am primarily interested in AI/ML development for biomedicine, with a focus on multimodal modeling and medical imaging. 
+Hi! I'm Audrey, a research data scientist at Stanford Medicine. My primary interest is AI/ML development for biomedicine, with a focus on multimodal modeling and medical imaging. 
 
 education
 ======
