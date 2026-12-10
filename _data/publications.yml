@@ -26,7 +26,7 @@
   venue: "Submitted to IEEE TSNRE"
   image: "mri_oc.png"
   pdf: ""
-  preprint: ""
+  preprint: "https://doi.org/10.64898/2026.12.07.26369899"
   arxiv: ""
   code: "https://github.com/StanfordNM/mri-opencap"
 
