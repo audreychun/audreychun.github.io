@@ -2,15 +2,14 @@
 # - Links are pdf, preprint, arxiv, and code. Leave one as "" to hide it.
 # - images are in images/publications/
 
-
-- title: "Training-free generation of 4D CT and other rare acquisitions improves segmentation across modalities"
-  authors: "Sadeé C., Dils A., Hundal N., Wan K., <strong>Chun A.</strong>, …, Gevaert O."
-  venue: ""
-  image: "phys_aug.jpg"
+- title: "Video-derived biomechanical function reflects whole-body MRI composition in neuromuscular disease"
+  authors: "<strong>Chun A.</strong>, Yao A., Vogt-Domke S., Covitz S., Ruth P., Rogers M., Pai A., He J., Attariwala R., Wesselink E., Weber K., de Monts C., Duong T."
+  venue: "Submitted to IEEE TSNRE"
+  image: "mri_oc.png"
   pdf: ""
-  preprint: "https://doi.org/10.64898/2026.10.22.26365566"
+  preprint: "https://doi.org/10.64898/2026.12.07.26369899"
   arxiv: ""
-  code: ""
+  code: "https://github.com/StanfordNM/mri-opencap"
 
 - title: "Semi-supervised machine learning reveals three distinct neuroanatomical subtypes in HIV-related cognitive impairment"
   authors: "<strong>Chun A.</strong>, Cooley S., An G., Ances B., Sotiras A."
@@ -20,15 +19,15 @@
   preprint: ""
   arxiv: ""
   code: ""
-
-- title: "Video-derived biomechanical function reflects whole-body MRI composition in neuromuscular disease"
-  authors: "<strong>Chun A.</strong>, Yao A., Vogt-Domke S., Covitz S., Ruth P., Rogers M., Pai A., He J., Attariwala R., Wesselink E., Weber K., de Monts C., Duong T."
-  venue: "Submitted to IEEE TSNRE"
-  image: "mri_oc.png"
+  
+- title: "Training-free generation of 4D CT and other rare acquisitions improves segmentation across modalities"
+  authors: "Sadeé C., Dils A., Hundal N., Wan K., <strong>Chun A.</strong>, …, Gevaert O."
+  venue: ""
+  image: "phys_aug.jpg"
   pdf: ""
-  preprint: "https://doi.org/10.64898/2026.12.07.26369899"
+  preprint: "https://doi.org/10.64898/2026.10.22.26365566"
   arxiv: ""
-  code: "https://github.com/StanfordNM/mri-opencap"
+  code: ""
 
 - title: "Deep learning models detect neuromuscular diseases and quantify functional impairment from video-derived biomechanics data"
   authors: "Covitz S., Ruth P., Vogt-Domke S., Ong C., Tan T., <strong>Chun A.</strong>, …, Duong T., Delp S."
